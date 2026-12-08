@@ -1,0 +1,568 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0533CBFD957E3FFF627483FD /* SampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = AED227390C1390DD27F11B3B /* SampleData.swift */; };
+		073EBD58E83B425B7B43B0A2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9DA71EDFC6965F8A614DE1A1 /* Assets.xcassets */; };
+		0F765E145E99DAC17A05175F /* LogicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67138C301735EB684C46258B /* LogicTests.swift */; };
+		1A7FAE3896739BAF04BB8280 /* BusinessDays.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E83B895BDE79C5D9F826005 /* BusinessDays.swift */; };
+		211F9AEE017183B28D2D2937 /* PaySlip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B9BA94600FDEB52E552AB82 /* PaySlip.swift */; };
+		33DBA76D2AD4C4BC73795BD9 /* ScreenshotData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047D09F6B9BDF6506B4FF5D5 /* ScreenshotData.swift */; };
+		51A0E82A044F46D2D7C0DDE6 /* AddPayslipView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABE6A3FDEFD97CAD2B586EE4 /* AddPayslipView.swift */; };
+		5254D236D997E8D52FDC5E31 /* PaydayCheckApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93BA49F38EFD102AB2763A1C /* PaydayCheckApp.swift */; };
+		5FA082C7F5015560090F17B3 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E09550CF76BE92D00451A95 /* PaywallView.swift */; };
+		64C117072244D84C0F6BE798 /* RatingPrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38BE998B42E716034AAAF991 /* RatingPrompt.swift */; };
+		64CCDA4897C005FF2DB53964 /* DocumentScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 217D84CFBF7E6A64FBD1F390 /* DocumentScanner.swift */; };
+		69F8B518E8ABCA4F3E0E7B68 /* StoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 037E50E8B6FDD05572BDF273 /* StoreTests.swift */; };
+		6D03FB5641913974BF4EDF5B /* MissingSuperGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5440D0A9FCD099FA93CE1EDB /* MissingSuperGuide.swift */; };
+		6D77A5586D6046720798D0ED /* PaydayCheck.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 2AF23C9150F1CE6AAB567D04 /* PaydayCheck.storekit */; };
+		708105EAF90DD19E234C9AF3 /* ReminderScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94BFE505AA5037CE12E47764 /* ReminderScheduler.swift */; };
+		76BCFF71B2B92A97EDA86FBB /* PDFReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86F2ED7F7E7DDA72D42B17C6 /* PDFReader.swift */; };
+		7C7894C5F69C65093825D4E9 /* TextRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54B42A50ADA53714C1338E25 /* TextRecognizer.swift */; };
+		8497EA8E10624C14D2F55080 /* PayslipDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F8C9C0BEF80DADE189F793E /* PayslipDetailView.swift */; };
+		85A79204D6008A24E8843AA1 /* PrivacyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D798B44A4BDA80C3151AEC36 /* PrivacyView.swift */; };
+		8AA001FFCCF29448CC456506 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74112012E702D60C52A30B58 /* SettingsView.swift */; };
+		BFC39130A7A4EF8CE6409920 /* PayslipParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6D644903CC5CA2B130E1AD7 /* PayslipParser.swift */; };
+		CB91A9B76FA93008A3DE8BBD /* PDFReaderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F88F153DCE8334C9C90DCA2 /* PDFReaderTests.swift */; };
+		D00B586BFB31A11E34429A53 /* ProAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FC12DA7025F1DDC3406C6B3 /* ProAccess.swift */; };
+		E967991E5F81EA50D7C3E92E /* Money.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7A4AD1595943C0E63DEDCAD /* Money.swift */; };
+		EB3FE26A629D6A0D82407089 /* SuperRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F6AD102E0082417ABA560E0 /* SuperRules.swift */; };
+		F80424994F5477A0646FBE9C /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A9243592F940D048B386E00 /* DashboardView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		501181CD393FA548076E61C2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 94387284FFECB3D08FAF3939 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 537443A7F5FBFE49AA92AA85;
+			remoteInfo = PaydayCheck;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		037E50E8B6FDD05572BDF273 /* StoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreTests.swift; sourceTree = "<group>"; };
+		047D09F6B9BDF6506B4FF5D5 /* ScreenshotData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotData.swift; sourceTree = "<group>"; };
+		0E09550CF76BE92D00451A95 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		18CF2521FFF8DD9CE85A8F0C /* PaydayCheck.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PaydayCheck.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A9243592F940D048B386E00 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		217D84CFBF7E6A64FBD1F390 /* DocumentScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentScanner.swift; sourceTree = "<group>"; };
+		2AF23C9150F1CE6AAB567D04 /* PaydayCheck.storekit */ = {isa = PBXFileReference; path = PaydayCheck.storekit; sourceTree = "<group>"; };
+		38BE998B42E716034AAAF991 /* RatingPrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RatingPrompt.swift; sourceTree = "<group>"; };
+		4F8C9C0BEF80DADE189F793E /* PayslipDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PayslipDetailView.swift; sourceTree = "<group>"; };
+		5440D0A9FCD099FA93CE1EDB /* MissingSuperGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissingSuperGuide.swift; sourceTree = "<group>"; };
+		54B42A50ADA53714C1338E25 /* TextRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextRecognizer.swift; sourceTree = "<group>"; };
+		5E83B895BDE79C5D9F826005 /* BusinessDays.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusinessDays.swift; sourceTree = "<group>"; };
+		5FC12DA7025F1DDC3406C6B3 /* ProAccess.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProAccess.swift; sourceTree = "<group>"; };
+		67138C301735EB684C46258B /* LogicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogicTests.swift; sourceTree = "<group>"; };
+		74112012E702D60C52A30B58 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		7F6AD102E0082417ABA560E0 /* SuperRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuperRules.swift; sourceTree = "<group>"; };
+		86F2ED7F7E7DDA72D42B17C6 /* PDFReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFReader.swift; sourceTree = "<group>"; };
+		8F88F153DCE8334C9C90DCA2 /* PDFReaderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFReaderTests.swift; sourceTree = "<group>"; };
+		93BA49F38EFD102AB2763A1C /* PaydayCheckApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaydayCheckApp.swift; sourceTree = "<group>"; };
+		94BFE505AA5037CE12E47764 /* ReminderScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderScheduler.swift; sourceTree = "<group>"; };
+		9B9BA94600FDEB52E552AB82 /* PaySlip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaySlip.swift; sourceTree = "<group>"; };
+		9DA71EDFC6965F8A614DE1A1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		ABE6A3FDEFD97CAD2B586EE4 /* AddPayslipView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddPayslipView.swift; sourceTree = "<group>"; };
+		AE8F8B219B2E417ECD61D120 /* PaydayCheckTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PaydayCheckTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AED227390C1390DD27F11B3B /* SampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleData.swift; sourceTree = "<group>"; };
+		D6D644903CC5CA2B130E1AD7 /* PayslipParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PayslipParser.swift; sourceTree = "<group>"; };
+		D798B44A4BDA80C3151AEC36 /* PrivacyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyView.swift; sourceTree = "<group>"; };
+		D7A4AD1595943C0E63DEDCAD /* Money.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Money.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		060F3E4C0E99391434C3781F /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				67138C301735EB684C46258B /* LogicTests.swift */,
+				8F88F153DCE8334C9C90DCA2 /* PDFReaderTests.swift */,
+				037E50E8B6FDD05572BDF273 /* StoreTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		11C7F92303090EF433FD7F08 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				18CF2521FFF8DD9CE85A8F0C /* PaydayCheck.app */,
+				AE8F8B219B2E417ECD61D120 /* PaydayCheckTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		22A0274B42AFA54D13A94EEE = {
+			isa = PBXGroup;
+			children = (
+				67A5DF16DE6F039DBC588CEA /* Sources */,
+				D9A539C0D061E4C4FF805662 /* StoreKit */,
+				060F3E4C0E99391434C3781F /* Tests */,
+				11C7F92303090EF433FD7F08 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		27810D8A9F273079BF72FCB7 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				5FC12DA7025F1DDC3406C6B3 /* ProAccess.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		48CBAF87836ED97246A9E908 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				9B9BA94600FDEB52E552AB82 /* PaySlip.swift */,
+				AED227390C1390DD27F11B3B /* SampleData.swift */,
+				047D09F6B9BDF6506B4FF5D5 /* ScreenshotData.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		4A9F67C7BE88FB7F71C7FF6F /* App */ = {
+			isa = PBXGroup;
+			children = (
+				93BA49F38EFD102AB2763A1C /* PaydayCheckApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		67A5DF16DE6F039DBC588CEA /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				9DA71EDFC6965F8A614DE1A1 /* Assets.xcassets */,
+				4A9F67C7BE88FB7F71C7FF6F /* App */,
+				DF8969EE7300503D0008B34A /* Logic */,
+				48CBAF87836ED97246A9E908 /* Models */,
+				B7365D3E46E0F994608AC8C6 /* Services */,
+				27810D8A9F273079BF72FCB7 /* Store */,
+				A3FA9C0A3CADD3C3BB0D82B4 /* Views */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		A3FA9C0A3CADD3C3BB0D82B4 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				ABE6A3FDEFD97CAD2B586EE4 /* AddPayslipView.swift */,
+				1A9243592F940D048B386E00 /* DashboardView.swift */,
+				217D84CFBF7E6A64FBD1F390 /* DocumentScanner.swift */,
+				5440D0A9FCD099FA93CE1EDB /* MissingSuperGuide.swift */,
+				4F8C9C0BEF80DADE189F793E /* PayslipDetailView.swift */,
+				0E09550CF76BE92D00451A95 /* PaywallView.swift */,
+				D798B44A4BDA80C3151AEC36 /* PrivacyView.swift */,
+				74112012E702D60C52A30B58 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B7365D3E46E0F994608AC8C6 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				86F2ED7F7E7DDA72D42B17C6 /* PDFReader.swift */,
+				38BE998B42E716034AAAF991 /* RatingPrompt.swift */,
+				94BFE505AA5037CE12E47764 /* ReminderScheduler.swift */,
+				54B42A50ADA53714C1338E25 /* TextRecognizer.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		D9A539C0D061E4C4FF805662 /* StoreKit */ = {
+			isa = PBXGroup;
+			children = (
+				2AF23C9150F1CE6AAB567D04 /* PaydayCheck.storekit */,
+			);
+			path = StoreKit;
+			sourceTree = "<group>";
+		};
+		DF8969EE7300503D0008B34A /* Logic */ = {
+			isa = PBXGroup;
+			children = (
+				5E83B895BDE79C5D9F826005 /* BusinessDays.swift */,
+				D7A4AD1595943C0E63DEDCAD /* Money.swift */,
+				D6D644903CC5CA2B130E1AD7 /* PayslipParser.swift */,
+				7F6AD102E0082417ABA560E0 /* SuperRules.swift */,
+			);
+			path = Logic;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		537443A7F5FBFE49AA92AA85 /* PaydayCheck */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 20F2C5E7620D04780CD15DF4 /* Build configuration list for PBXNativeTarget "PaydayCheck" */;
+			buildPhases = (
+				407D2842DC9BDE5668C6928E /* Sources */,
+				55558A318F8368995F9EBF1D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PaydayCheck;
+			packageProductDependencies = (
+			);
+			productName = PaydayCheck;
+			productReference = 18CF2521FFF8DD9CE85A8F0C /* PaydayCheck.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8DC23844F1D9001190A21604 /* PaydayCheckTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 95CAC386FE9EBD19750B76FD /* Build configuration list for PBXNativeTarget "PaydayCheckTests" */;
+			buildPhases = (
+				E6C113BEFC07548F642F3C08 /* Sources */,
+				96A82B7024BDD9D09EACFFEA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F33703956A0AB4E7289B7FAD /* PBXTargetDependency */,
+			);
+			name = PaydayCheckTests;
+			packageProductDependencies = (
+			);
+			productName = PaydayCheckTests;
+			productReference = AE8F8B219B2E417ECD61D120 /* PaydayCheckTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		94387284FFECB3D08FAF3939 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 24732BE9C7C2DBADE8D154A7 /* Build configuration list for PBXProject "PaydayCheck" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 22A0274B42AFA54D13A94EEE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 11C7F92303090EF433FD7F08 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				537443A7F5FBFE49AA92AA85 /* PaydayCheck */,
+				8DC23844F1D9001190A21604 /* PaydayCheckTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		55558A318F8368995F9EBF1D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				073EBD58E83B425B7B43B0A2 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96A82B7024BDD9D09EACFFEA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6D77A5586D6046720798D0ED /* PaydayCheck.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		407D2842DC9BDE5668C6928E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				51A0E82A044F46D2D7C0DDE6 /* AddPayslipView.swift in Sources */,
+				1A7FAE3896739BAF04BB8280 /* BusinessDays.swift in Sources */,
+				F80424994F5477A0646FBE9C /* DashboardView.swift in Sources */,
+				64CCDA4897C005FF2DB53964 /* DocumentScanner.swift in Sources */,
+				6D03FB5641913974BF4EDF5B /* MissingSuperGuide.swift in Sources */,
+				E967991E5F81EA50D7C3E92E /* Money.swift in Sources */,
+				76BCFF71B2B92A97EDA86FBB /* PDFReader.swift in Sources */,
+				211F9AEE017183B28D2D2937 /* PaySlip.swift in Sources */,
+				5254D236D997E8D52FDC5E31 /* PaydayCheckApp.swift in Sources */,
+				8497EA8E10624C14D2F55080 /* PayslipDetailView.swift in Sources */,
+				BFC39130A7A4EF8CE6409920 /* PayslipParser.swift in Sources */,
+				5FA082C7F5015560090F17B3 /* PaywallView.swift in Sources */,
+				85A79204D6008A24E8843AA1 /* PrivacyView.swift in Sources */,
+				D00B586BFB31A11E34429A53 /* ProAccess.swift in Sources */,
+				64C117072244D84C0F6BE798 /* RatingPrompt.swift in Sources */,
+				708105EAF90DD19E234C9AF3 /* ReminderScheduler.swift in Sources */,
+				0533CBFD957E3FFF627483FD /* SampleData.swift in Sources */,
+				33DBA76D2AD4C4BC73795BD9 /* ScreenshotData.swift in Sources */,
+				8AA001FFCCF29448CC456506 /* SettingsView.swift in Sources */,
+				EB3FE26A629D6A0D82407089 /* SuperRules.swift in Sources */,
+				7C7894C5F69C65093825D4E9 /* TextRecognizer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6C113BEFC07548F642F3C08 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F765E145E99DAC17A05175F /* LogicTests.swift in Sources */,
+				CB91A9B76FA93008A3DE8BBD /* PDFReaderTests.swift in Sources */,
+				69F8B518E8ABCA4F3E0E7B68 /* StoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F33703956A0AB4E7289B7FAD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 537443A7F5FBFE49AA92AA85 /* PaydayCheck */;
+			targetProxy = 501181CD393FA548076E61C2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		088B49BFB845DA2C19520997 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		133320C1C7B93DF8185A10F4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Support/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Payday Check";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Scan your payslip so Payday Check can read the super amount. The photo stays on your iPhone.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.paydaycheck.ios;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		255C49E39DB9E46C96CF6092 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Support/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Payday Check";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Scan your payslip so Payday Check can read the super amount. The photo stays on your iPhone.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.paydaycheck.ios;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		364E646BADFD90CED095C09D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.paydaycheck.PaydayCheckTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PaydayCheck.app/PaydayCheck";
+			};
+			name = Release;
+		};
+		64F5BC8BD9A7F710E8759D2A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		B1B69A80DDF07F8E3F80FACA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.paydaycheck.PaydayCheckTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PaydayCheck.app/PaydayCheck";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		20F2C5E7620D04780CD15DF4 /* Build configuration list for PBXNativeTarget "PaydayCheck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				255C49E39DB9E46C96CF6092 /* Debug */,
+				133320C1C7B93DF8185A10F4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		24732BE9C7C2DBADE8D154A7 /* Build configuration list for PBXProject "PaydayCheck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				088B49BFB845DA2C19520997 /* Debug */,
+				64F5BC8BD9A7F710E8759D2A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		95CAC386FE9EBD19750B76FD /* Build configuration list for PBXNativeTarget "PaydayCheckTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B1B69A80DDF07F8E3F80FACA /* Debug */,
+				364E646BADFD90CED095C09D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 94387284FFECB3D08FAF3939 /* Project object */;
+}

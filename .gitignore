@@ -1,0 +1,15 @@
+# Build output
+build/
+DerivedData/
+
+# Not part of the app project: store listing, website, design scripts
+AppStore/
+Website/
+Design/
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+
+# macOS
+.DS_Store
